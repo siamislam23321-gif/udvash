@@ -5,8 +5,8 @@ import fetch from "node-fetch";
 const app = express();
 const PORT = process.env.PORT || 3000;
 
-const GITHUB_USER = "YOUR_GITHUB_USERNAME";
-const REPO = "YOUR_REPO_NAME";
+const GITHUB_USER = "siamislam23321-gif";
+const REPO = "jjkjh";
 const BRANCH = "main";
 const FILE_PATH = "index.html";
 const TOKEN = process.env.GITHUB_TOKEN || "YOUR_GITHUB_TOKEN";
