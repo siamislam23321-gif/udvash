@@ -9,7 +9,7 @@ const GITHUB_USER = "siamislam23321-gif";
 const REPO = "jjkjh";
 const BRANCH = "main";
 const FILE_PATH = "index.html";
-const TOKEN = process.env.GITHUB_TOKEN || "YOUR_GITHUB_TOKEN";
+const TOKEN = process.env.GITHUB_TOKEN;
 
 app.use(bodyParser.urlencoded({ extended: true }));
 app.use(bodyParser.json());
